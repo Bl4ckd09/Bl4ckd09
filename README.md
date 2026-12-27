@@ -18,7 +18,7 @@ Building AI systems across **consumer-GPU LLM training, GPU-accelerated computin
 
 **Consumer-GPU LLM training & evaluation**
 
-Adapting nanochat to push end-to-end LLM training on a **single RTX 4070 12GB** — including ~1B-parameter training, OOM-safe fallbacks, checkpoint recovery, LoRA, lower-memory evaluation, and experiment automation.
+Adapting nanochat to run end-to-end LLM training on a **single RTX 4070 12GB**, with a 910M-parameter base model, OOM-safe fallbacks, checkpoint recovery, LoRA, lower-memory evaluation, and experiment automation.
 
 `PyTorch` · `CUDA` · `LoRA` · `W&B`
 
@@ -27,11 +27,11 @@ Adapting nanochat to push end-to-end LLM training on a **single RTX 4070 12GB** 
 
 ### 🏆 [Access Health](https://github.com/Bl4ckd09/Access-Health)
 
-**NVIDIA Hackathon Winner · GPU graph intelligence**
+**Hack for Impact London 2026 winner · Live vision AI**
 
-A disruption early-warning system for London small businesses. Uses **RAPIDS cuGraph/cuDF** to propagate live transport and road disruptions through urban networks and identify affected businesses and critical infrastructure.
+Spots live road incidents in central London on about 450 TfL traffic cameras. People and number plates are blurred before the vision model sees a frame, and no camera image is stored. [Live map](https://access-health-seven.vercel.app)
 
-`RAPIDS` · `cuGraph` · `FastAPI` · `NVIDIA`
+`vLLM` · `Qwen` · `FastAPI` · `Modal`
 
 </td>
 </tr>
@@ -39,11 +39,11 @@ A disruption early-warning system for London small businesses. Uses **RAPIDS cuG
 <tr>
 <td width="50%" valign="top">
 
-### 🏆 [Stella](https://github.com/Bl4ckd09/Stella)
+### 🏆 [Rateback](https://github.com/Bl4ckd09/Stella) (formerly Stella)
 
 **Vercel Hackathon Winner · Autonomous agent system**
 
-A multi-agent system that runs real small-business workflows end-to-end, combining autonomous planning with deterministic financial logic, compliance gates, memory, human approvals, and a full operational console.
+Finds unclaimed Small Business Rate Relief and grants for London small businesses, by web lookup, phone or browser voice. A fixed rules engine works out every amount, so the agents never calculate money. [Live site](https://rateback.vercel.app)
 
 `Agents` · `Next.js` · `TypeScript` · `Vercel`
 
@@ -82,15 +82,7 @@ Human activity and posture recognition using **WiFi Channel State Information**,
 
 ---
 
-## GitHub
-
-<div align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=Bl4ckd09&show_icons=true&hide_border=true&rank_icon=github&theme=transparent"
-    alt="Sun's GitHub stats"
-  />
-</div>
+## More
 
 <div align="center">
   <sub>
